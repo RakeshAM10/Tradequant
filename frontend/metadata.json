@@ -1,0 +1,6 @@
+{
+  "name": "TradeQuant",
+  "description": "Professional-grade algorithmic real-time trading dashboard with advanced technical indicators, interactive candlestick charting, live signal triggers, and localized ledger portfolio tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
