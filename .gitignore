@@ -1,0 +1,76 @@
+# ============================================================
+# TRADEQUANT — .gitignore
+# ============================================================
+
+# ── Secrets & credentials ─────────────────────────────────
+.env
+.access_token
+*.token
+*_secret*
+*_credentials*
+
+# ── Database ──────────────────────────────────────────────
+tradequant.db
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Trained models (large binaries) ───────────────────────
+models/saved/
+models/backup_*/
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+catboost_info/
+
+# ── Data cache ────────────────────────────────────────────
+data/
+logs/
+*.log
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.coverage
+.coverage
+htmlcov/
+.tox/
+venv/
+env/
+.venv/
+.env/
+
+# ── Node / Frontend ───────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/build/
+.npm/
+*.tsbuildinfo
+
+# ── OS ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+
+# ── MLflow / experiment tracking ──────────────────────────
+mlruns/
+mlartifacts/
